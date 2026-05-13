@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "API Ecommerce",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "api", 
+    "Ecommerce"],
+  "author": "Amed Vanegas Rodríguez <amedvanegas369@gmail.com>",
+  "contributors": [],
+  "license": "ISC",
+  "type": "commonjs"
+}
